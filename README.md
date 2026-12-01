@@ -12,6 +12,7 @@ I'm SilentErased - a reverse engineer and tester
 
 -   🔍 [**BNMExplorer**](https://github.com/SilentErased/BNMExplorer) - a web-based runtime inspector and debugger for IL2CPP Unity games. Browse loaded assemblies, inspect the scene hierarchy, edit objects live through a dnSpy-like interface.
 -   🛠️ [**UnityPatcher**](https://github.com/SilentErased/UnityPatcher) - a .so injector for Unity games.
+-   🛠️ [**BNMLoader**](https://github.com/SilentErased/BNMLoader) - a .so injector for Unity games same as unitypatcher but with bnmexplorer and standalone on device.
 
 ### Tech Stack
 
